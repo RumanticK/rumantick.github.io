@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "season": 1,
+  "asOfDate": "2026-12-31",
+  "note": "SDK: подтверждён захват (125,175) после отказа от (25,225). Второй захват 31 декабря ещё не подтверждён. По другим альянсам фактические данные не предоставлены.",
+  "alliances": [
+    {
+      "id": "SDK",
+      "color": "#9853dd",
+      "known": true,
+      "owned": [
+        10003,
+        10004,
+        10024,
+        10025,
+        10044
+      ]
+    },
+    {
+      "id": "NKM",
+      "color": "#ee8b28",
+      "known": false,
+      "owned": []
+    },
+    {
+      "id": "KTA",
+      "color": "#159c8a",
+      "known": false,
+      "owned": []
+    },
+    {
+      "id": "EXMM",
+      "color": "#3684de",
+      "known": false,
+      "owned": []
+    },
+    {
+      "id": "ALP",
+      "color": "#db497a",
+      "known": false,
+      "owned": []
+    }
+  ],
+  "progress": {
+    "SDK": {
+      "revision": "2026-12-31 / общий календарь v2",
+      "completedActions": [
+        "2026-12-31:0",
+        "2026-12-31:1"
+      ]
+    }
+  }
+}

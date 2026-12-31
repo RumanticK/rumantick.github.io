@@ -1,0 +1,1074 @@
+{
+  "schemaVersion": 1,
+  "season": 1,
+  "ourAlliance": "SDK",
+  "revision": "2026-12-31 / общий календарь v2",
+  "note": "SDK: лучший найденный календарь; абсолютный максимум не доказан. Нефть оценивается на конец дня. Чужие маршруты согласованы без дат. Факт не следует из плана.",
+  "rules": {
+    "maxCities": 4,
+    "strongholdBase": 3,
+    "cityCapturesPerDay": 2,
+    "strongholdCapturesPerDay": 2,
+    "cityInfluencePerLevel": 100000,
+    "strongholdInfluencePerLevel": 5000,
+    "sameObjectRecaptureHours": 24,
+    "cityUnlocks": [
+      {
+        "date": "2026-12-30",
+        "maxLevel": 1
+      },
+      {
+        "date": "2027-01-02",
+        "maxLevel": 2
+      },
+      {
+        "date": "2027-01-06",
+        "maxLevel": 3
+      },
+      {
+        "date": "2027-01-09",
+        "maxLevel": 4
+      },
+      {
+        "date": "2027-01-13",
+        "maxLevel": 5
+      },
+      {
+        "date": "2027-01-16",
+        "maxLevel": 6
+      }
+    ]
+  },
+  "alliances": [
+    {
+      "id": "SDK",
+      "target": [
+        10108,
+        10109,
+        10127,
+        10130,
+        10147,
+        10151,
+        10168,
+        10172,
+        10187,
+        10208,
+        10209
+      ],
+      "route": {
+        "steps": [],
+        "edges": []
+      },
+      "days": [
+        {
+          "date": "2026-12-31",
+          "actions": [
+            {
+              "key": "2026-12-31:0",
+              "action": "release",
+              "objectId": 10005
+            },
+            {
+              "key": "2026-12-31:1",
+              "action": "capture",
+              "objectId": 10044
+            },
+            {
+              "key": "2026-12-31:2",
+              "action": "release",
+              "objectId": 10025
+            },
+            {
+              "key": "2026-12-31:3",
+              "action": "capture",
+              "objectId": 10065
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "actions": [
+            {
+              "key": "2027-01-01:0",
+              "action": "release",
+              "objectId": 10044
+            },
+            {
+              "key": "2027-01-01:1",
+              "action": "capture",
+              "objectId": 10066
+            },
+            {
+              "key": "2027-01-01:2",
+              "action": "release",
+              "objectId": 10003
+            },
+            {
+              "key": "2027-01-01:3",
+              "action": "capture",
+              "objectId": 10084
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "actions": [
+            {
+              "key": "2027-01-02:0",
+              "action": "capture",
+              "objectId": 10043
+            },
+            {
+              "key": "2027-01-02:1",
+              "action": "capture",
+              "objectId": 10045
+            },
+            {
+              "key": "2027-01-02:2",
+              "action": "capture",
+              "objectId": 10067
+            },
+            {
+              "key": "2027-01-02:3",
+              "action": "capture",
+              "objectId": 10088
+            }
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "actions": [
+            {
+              "key": "2027-01-03:0",
+              "action": "release",
+              "objectId": 10067
+            },
+            {
+              "key": "2027-01-03:1",
+              "action": "capture",
+              "objectId": 10108
+            },
+            {
+              "key": "2027-01-03:2",
+              "action": "release",
+              "objectId": 10065
+            },
+            {
+              "key": "2027-01-03:3",
+              "action": "capture",
+              "objectId": 10129
+            }
+          ]
+        },
+        {
+          "date": "2027-01-04",
+          "actions": [
+            {
+              "key": "2027-01-04:0",
+              "action": "release",
+              "objectId": 10066
+            },
+            {
+              "key": "2027-01-04:1",
+              "action": "capture",
+              "objectId": 10130
+            },
+            {
+              "key": "2027-01-04:2",
+              "action": "release",
+              "objectId": 10024
+            },
+            {
+              "key": "2027-01-04:3",
+              "action": "capture",
+              "objectId": 10151
+            }
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "actions": [
+            {
+              "key": "2027-01-05:0",
+              "action": "release",
+              "objectId": 10088
+            },
+            {
+              "key": "2027-01-05:1",
+              "action": "capture",
+              "objectId": 10148
+            },
+            {
+              "key": "2027-01-05:2",
+              "action": "release",
+              "objectId": 10129
+            },
+            {
+              "key": "2027-01-05:3",
+              "action": "capture",
+              "objectId": 10172
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "actions": [
+            {
+              "key": "2027-01-06:0",
+              "action": "capture",
+              "objectId": 10087
+            },
+            {
+              "key": "2027-01-06:1",
+              "action": "capture",
+              "objectId": 10168
+            },
+            {
+              "key": "2027-01-06:2",
+              "action": "release",
+              "objectId": 10004
+            },
+            {
+              "key": "2027-01-06:3",
+              "action": "capture",
+              "objectId": 10105
+            },
+            {
+              "key": "2027-01-06:4",
+              "action": "release",
+              "objectId": 10148
+            },
+            {
+              "key": "2027-01-06:5",
+              "action": "capture",
+              "objectId": 10167
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "actions": [
+            {
+              "key": "2027-01-07:0",
+              "action": "release",
+              "objectId": 10084
+            },
+            {
+              "key": "2027-01-07:1",
+              "action": "capture",
+              "objectId": 10189
+            },
+            {
+              "key": "2027-01-07:2",
+              "action": "release",
+              "objectId": 10108
+            },
+            {
+              "key": "2027-01-07:3",
+              "action": "capture",
+              "objectId": 10208
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "actions": [
+            {
+              "key": "2027-01-08:0",
+              "action": "release",
+              "objectId": 10189
+            },
+            {
+              "key": "2027-01-08:1",
+              "action": "capture",
+              "objectId": 10147
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "actions": [
+            {
+              "key": "2027-01-09:0",
+              "action": "release",
+              "objectId": 10045
+            },
+            {
+              "key": "2027-01-09:1",
+              "action": "capture",
+              "objectId": 10127
+            },
+            {
+              "key": "2027-01-09:2",
+              "action": "release",
+              "objectId": 10105
+            },
+            {
+              "key": "2027-01-09:3",
+              "action": "capture",
+              "objectId": 10109
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "actions": []
+        },
+        {
+          "date": "2027-01-11",
+          "actions": []
+        },
+        {
+          "date": "2027-01-12",
+          "actions": []
+        },
+        {
+          "date": "2027-01-13",
+          "actions": [
+            {
+              "key": "2027-01-13:0",
+              "action": "release",
+              "objectId": 10087
+            },
+            {
+              "key": "2027-01-13:1",
+              "action": "capture",
+              "objectId": 10187
+            },
+            {
+              "key": "2027-01-13:2",
+              "action": "release",
+              "objectId": 10109
+            },
+            {
+              "key": "2027-01-13:3",
+              "action": "capture",
+              "objectId": 10149
+            }
+          ]
+        },
+        {
+          "date": "2027-01-14",
+          "actions": []
+        },
+        {
+          "date": "2027-01-15",
+          "actions": []
+        },
+        {
+          "date": "2027-01-16",
+          "actions": [
+            {
+              "key": "2027-01-16:0",
+              "action": "release",
+              "objectId": 10149
+            },
+            {
+              "key": "2027-01-16:1",
+              "action": "capture",
+              "objectId": 10209
+            },
+            {
+              "key": "2027-01-16:2",
+              "action": "release",
+              "objectId": 10167
+            },
+            {
+              "key": "2027-01-16:3",
+              "action": "capture",
+              "objectId": 10108
+            },
+            {
+              "key": "2027-01-16:4",
+              "action": "release",
+              "objectId": 10043
+            },
+            {
+              "key": "2027-01-16:5",
+              "action": "capture",
+              "objectId": 10109
+            }
+          ]
+        }
+      ],
+      "baseline": {
+        "date": "2026-12-31",
+        "owned": [
+          10003,
+          10004,
+          10005,
+          10024,
+          10025
+        ]
+      }
+    },
+    {
+      "id": "NKM",
+      "target": [
+        10112,
+        10132,
+        10152,
+        10171,
+        10173,
+        10192,
+        10194,
+        10212,
+        10214,
+        10215,
+        10232
+      ],
+      "route": {
+        "steps": [
+          {
+            "action": "capture",
+            "objectId": 10006
+          },
+          {
+            "action": "capture",
+            "objectId": 10007
+          },
+          {
+            "action": "capture",
+            "objectId": 10027
+          },
+          {
+            "action": "capture",
+            "objectId": 10048
+          },
+          {
+            "action": "capture",
+            "objectId": 10069
+          },
+          {
+            "action": "capture",
+            "objectId": 10070
+          },
+          {
+            "action": "capture",
+            "objectId": 10091
+          },
+          {
+            "action": "capture",
+            "objectId": 10112
+          },
+          {
+            "action": "capture",
+            "objectId": 10132
+          },
+          {
+            "action": "capture",
+            "objectId": 10152
+          },
+          {
+            "action": "release",
+            "objectId": 10007
+          },
+          {
+            "action": "capture",
+            "objectId": 10173
+          },
+          {
+            "action": "release",
+            "objectId": 10091
+          },
+          {
+            "action": "capture",
+            "objectId": 10171
+          },
+          {
+            "action": "capture",
+            "objectId": 10192
+          },
+          {
+            "action": "release",
+            "objectId": 10006
+          },
+          {
+            "action": "capture",
+            "objectId": 10194
+          },
+          {
+            "action": "release",
+            "objectId": 10070
+          },
+          {
+            "action": "capture",
+            "objectId": 10212
+          },
+          {
+            "action": "release",
+            "objectId": 10027
+          },
+          {
+            "action": "capture",
+            "objectId": 10214
+          },
+          {
+            "action": "release",
+            "objectId": 10048
+          },
+          {
+            "action": "capture",
+            "objectId": 10215
+          },
+          {
+            "action": "release",
+            "objectId": 10069
+          },
+          {
+            "action": "capture",
+            "objectId": 10232
+          }
+        ],
+        "edges": [
+          [
+            10006,
+            10007
+          ],
+          [
+            10007,
+            10027
+          ],
+          [
+            10027,
+            10048
+          ],
+          [
+            10048,
+            10069
+          ],
+          [
+            10069,
+            10070
+          ],
+          [
+            10070,
+            10091
+          ],
+          [
+            10091,
+            10112
+          ],
+          [
+            10112,
+            10132
+          ],
+          [
+            10132,
+            10152
+          ],
+          [
+            10152,
+            10173
+          ],
+          [
+            10152,
+            10171
+          ],
+          [
+            10171,
+            10192
+          ],
+          [
+            10173,
+            10194
+          ],
+          [
+            10192,
+            10212
+          ],
+          [
+            10194,
+            10214
+          ],
+          [
+            10194,
+            10215
+          ],
+          [
+            10212,
+            10232
+          ]
+        ]
+      },
+      "days": []
+    },
+    {
+      "id": "KTA",
+      "target": [
+        10231,
+        10233,
+        10235,
+        10252,
+        10254,
+        10272,
+        10275,
+        10292,
+        10295,
+        10314,
+        10315
+      ],
+      "route": {
+        "steps": [
+          {
+            "action": "capture",
+            "objectId": 10390
+          },
+          {
+            "action": "capture",
+            "objectId": 10391
+          },
+          {
+            "action": "capture",
+            "objectId": 10372
+          },
+          {
+            "action": "capture",
+            "objectId": 10353
+          },
+          {
+            "action": "capture",
+            "objectId": 10333
+          },
+          {
+            "action": "capture",
+            "objectId": 10314
+          },
+          {
+            "action": "capture",
+            "objectId": 10295
+          },
+          {
+            "action": "capture",
+            "objectId": 10275
+          },
+          {
+            "action": "capture",
+            "objectId": 10254
+          },
+          {
+            "action": "release",
+            "objectId": 10391
+          },
+          {
+            "action": "capture",
+            "objectId": 10233
+          },
+          {
+            "action": "capture",
+            "objectId": 10252
+          },
+          {
+            "action": "release",
+            "objectId": 10353
+          },
+          {
+            "action": "capture",
+            "objectId": 10231
+          },
+          {
+            "action": "capture",
+            "objectId": 10315
+          },
+          {
+            "action": "release",
+            "objectId": 10372
+          },
+          {
+            "action": "capture",
+            "objectId": 10235
+          },
+          {
+            "action": "release",
+            "objectId": 10333
+          },
+          {
+            "action": "capture",
+            "objectId": 10272
+          },
+          {
+            "action": "release",
+            "objectId": 10390
+          },
+          {
+            "action": "capture",
+            "objectId": 10292
+          }
+        ],
+        "edges": [
+          [
+            10390,
+            10391
+          ],
+          [
+            10391,
+            10372
+          ],
+          [
+            10372,
+            10353
+          ],
+          [
+            10353,
+            10333
+          ],
+          [
+            10333,
+            10314
+          ],
+          [
+            10314,
+            10295
+          ],
+          [
+            10295,
+            10275
+          ],
+          [
+            10275,
+            10254
+          ],
+          [
+            10254,
+            10233
+          ],
+          [
+            10233,
+            10252
+          ],
+          [
+            10252,
+            10231
+          ],
+          [
+            10295,
+            10315
+          ],
+          [
+            10254,
+            10235
+          ],
+          [
+            10252,
+            10272
+          ],
+          [
+            10272,
+            10292
+          ]
+        ]
+      },
+      "days": []
+    },
+    {
+      "id": "EXMM",
+      "target": [
+        10205,
+        10225,
+        10244,
+        10247,
+        10248,
+        10265,
+        10266,
+        10268,
+        10284,
+        10288,
+        10305
+      ],
+      "route": {
+        "steps": [
+          {
+            "action": "capture",
+            "objectId": 10181
+          },
+          {
+            "action": "capture",
+            "objectId": 10201
+          },
+          {
+            "action": "capture",
+            "objectId": 10202
+          },
+          {
+            "action": "capture",
+            "objectId": 10223
+          },
+          {
+            "action": "capture",
+            "objectId": 10244
+          },
+          {
+            "action": "capture",
+            "objectId": 10225
+          },
+          {
+            "action": "capture",
+            "objectId": 10265
+          },
+          {
+            "action": "capture",
+            "objectId": 10284
+          },
+          {
+            "action": "release",
+            "objectId": 10201
+          },
+          {
+            "action": "capture",
+            "objectId": 10305
+          },
+          {
+            "action": "capture",
+            "objectId": 10266
+          },
+          {
+            "action": "release",
+            "objectId": 10223
+          },
+          {
+            "action": "capture",
+            "objectId": 10247
+          },
+          {
+            "action": "capture",
+            "objectId": 10205
+          },
+          {
+            "action": "capture",
+            "objectId": 10248
+          },
+          {
+            "action": "release",
+            "objectId": 10181
+          },
+          {
+            "action": "capture",
+            "objectId": 10268
+          },
+          {
+            "action": "release",
+            "objectId": 10202
+          },
+          {
+            "action": "capture",
+            "objectId": 10288
+          }
+        ],
+        "edges": [
+          [
+            10181,
+            10201
+          ],
+          [
+            10201,
+            10202
+          ],
+          [
+            10202,
+            10223
+          ],
+          [
+            10223,
+            10244
+          ],
+          [
+            10244,
+            10225
+          ],
+          [
+            10244,
+            10265
+          ],
+          [
+            10265,
+            10284
+          ],
+          [
+            10284,
+            10305
+          ],
+          [
+            10265,
+            10266
+          ],
+          [
+            10266,
+            10247
+          ],
+          [
+            10225,
+            10205
+          ],
+          [
+            10247,
+            10248
+          ],
+          [
+            10247,
+            10268
+          ],
+          [
+            10268,
+            10288
+          ]
+        ]
+      },
+      "days": []
+    },
+    {
+      "id": "ALP",
+      "target": [
+        10072,
+        10073,
+        10075,
+        10092,
+        10094,
+        10098,
+        10115,
+        10116,
+        10117,
+        10136,
+        10138
+      ],
+      "route": {
+        "steps": [
+          {
+            "action": "capture",
+            "objectId": 10015
+          },
+          {
+            "action": "capture",
+            "objectId": 10016
+          },
+          {
+            "action": "capture",
+            "objectId": 10036
+          },
+          {
+            "action": "capture",
+            "objectId": 10055
+          },
+          {
+            "action": "capture",
+            "objectId": 10075
+          },
+          {
+            "action": "capture",
+            "objectId": 10094
+          },
+          {
+            "action": "capture",
+            "objectId": 10115
+          },
+          {
+            "action": "capture",
+            "objectId": 10136
+          },
+          {
+            "action": "capture",
+            "objectId": 10116
+          },
+          {
+            "action": "capture",
+            "objectId": 10117
+          },
+          {
+            "action": "release",
+            "objectId": 10016
+          },
+          {
+            "action": "capture",
+            "objectId": 10098
+          },
+          {
+            "action": "release",
+            "objectId": 10055
+          },
+          {
+            "action": "capture",
+            "objectId": 10138
+          },
+          {
+            "action": "capture",
+            "objectId": 10073
+          },
+          {
+            "action": "release",
+            "objectId": 10015
+          },
+          {
+            "action": "capture",
+            "objectId": 10072
+          },
+          {
+            "action": "release",
+            "objectId": 10036
+          },
+          {
+            "action": "capture",
+            "objectId": 10092
+          }
+        ],
+        "edges": [
+          [
+            10015,
+            10016
+          ],
+          [
+            10016,
+            10036
+          ],
+          [
+            10036,
+            10055
+          ],
+          [
+            10055,
+            10075
+          ],
+          [
+            10075,
+            10094
+          ],
+          [
+            10094,
+            10115
+          ],
+          [
+            10115,
+            10136
+          ],
+          [
+            10115,
+            10116
+          ],
+          [
+            10116,
+            10117
+          ],
+          [
+            10117,
+            10098
+          ],
+          [
+            10117,
+            10138
+          ],
+          [
+            10094,
+            10073
+          ],
+          [
+            10073,
+            10072
+          ],
+          [
+            10072,
+            10092
+          ]
+        ]
+      },
+      "days": []
+    }
+  ]
+}
