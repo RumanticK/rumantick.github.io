@@ -1,0 +1,62 @@
+name: Deploy website to GitHub Pages
+
+# One-time setup: Settings → Pages → Build and deployment → Source: GitHub Actions.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'zrr/**'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Finish an active deployment; publish the newest queued revision next.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Validate and prepare static website
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          for name in ('ownership.json', 'plans.json', 'world_maps.json'):
+              path = Path('zrr/sdk') / name
+              json.loads(path.read_text(encoding='utf-8'))
+              print(f'Valid JSON: {path}')
+          for name in ('zrr/index.html', 'zrr/sdk/s1_map.html'):
+              path = Path(name)
+              if not path.is_file() or not path.stat().st_size:
+                  raise SystemExit(f'Missing or empty page: {path}')
+          PY
+          mkdir -p _site
+          cp -R zrr _site/zrr
+          touch _site/.nojekyll
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
